@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Motion Demo</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="loader" aria-live="polite">
+      <div class="loader__mark">M</div>
+      <div class="loader__bar">
+        <span></span>
+      </div>
+      <p class="loader__count">0%</p>
+    </div>
+
+    <div class="cursor" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Motion Studio home">
+        <span>Motion</span>
+        <span>Studio</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#work">Works</a>
+        <a href="#services">Design</a>
+        <a href="#services">Dev</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Intro">
+        <div class="hero__media" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=80"
+            alt=""
+          />
+        </div>
+        <div class="hero__copy">
+          <p class="eyebrow">Based in Italy / available worldwide</p>
+          <h1 class="hero-title" data-split>
+            The creative studio you've been eager to meet.
+          </h1>
+        </div>
+        <a class="discover" href="#work" aria-label="Discover featured projects">
+          <svg viewBox="0 0 160 160" aria-hidden="true">
+            <defs>
+              <path
+                id="circlePath"
+                d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"
+              />
+            </defs>
+            <text>
+              <textPath href="#circlePath">
+                DISCOVER - DISCOVER - DISCOVER -
+              </textPath>
+            </text>
+          </svg>
+          <span></span>
+        </a>
+      </section>
+
+      <section class="studio-strip" aria-label="Studio statement">
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__track">
+            <span>Brand systems</span>
+            <span>Web experiences</span>
+            <span>Digital campaigns</span>
+            <span>Motion direction</span>
+            <span>Brand systems</span>
+            <span>Web experiences</span>
+            <span>Digital campaigns</span>
+            <span>Motion direction</span>
+          </div>
+        </div>
+        <div class="studio-strip__content">
+          <p>Info</p>
+          <h2>
+            We shape visual identities, commerce platforms, campaign systems,
+            and editorial web moments for independent brands.
+          </h2>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-label="Featured projects">
+        <div class="section-kicker">Projects</div>
+        <h2 class="section-title">Featured</h2>
+        <div class="project-preview" aria-hidden="true">
+          <img src="" alt="" />
+        </div>
+        <div class="project-list">
+          <a
+            class="project-row"
+            href="#contact"
+            data-image="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=80"
+          >
+            <span class="project-row__index">01</span>
+            <span class="project-row__name">Atelier Forma</span>
+            <span class="project-row__meta">Website / Art direction / SEO</span>
+          </a>
+          <a
+            class="project-row"
+            href="#contact"
+            data-image="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=80"
+          >
+            <span class="project-row__index">02</span>
+            <span class="project-row__name">Northline Goods</span>
+            <span class="project-row__meta">E-commerce / UI / Campaign</span>
+          </a>
+          <a
+            class="project-row"
+            href="#contact"
+            data-image="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+          >
+            <span class="project-row__index">03</span>
+            <span class="project-row__name">Casa Lume</span>
+            <span class="project-row__meta">Identity / Website / Content</span>
+          </a>
+          <a
+            class="project-row"
+            href="#contact"
+            data-image="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
+          >
+            <span class="project-row__index">04</span>
+            <span class="project-row__name">Horizon Works</span>
+            <span class="project-row__meta">Product / Cloud app / Motion</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="services" id="services" aria-label="Services">
+        <div class="section-kicker">Services</div>
+        <h2 class="section-title">
+          Collaborating with brands across design, technology, and digital
+          growth.
+        </h2>
+        <div class="service-grid">
+          <section>
+            <h3>Design</h3>
+            <p>Brand identity</p>
+            <p>Graphic design</p>
+            <p>Packaging</p>
+            <p>Art direction</p>
+          </section>
+          <section>
+            <h3>Dev</h3>
+            <p>Front-end</p>
+            <p>Back-end</p>
+            <p>E-commerce</p>
+            <p>Cloud software</p>
+          </section>
+          <section>
+            <h3>Digital</h3>
+            <p>Advertising</p>
+            <p>Social media</p>
+            <p>Editorial</p>
+            <p>SEO / SEM</p>
+          </section>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-label="Contact">
+        <p>Have an idea?</p>
+        <a href="mailto:hello@example.com">Let's make it move.</a>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
