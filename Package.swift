@@ -11,6 +11,12 @@ let package = Package(
         .executable(name: "FunEffects", targets: ["FunEffects"])
     ],
     targets: [
-        .executableTarget(name: "FunEffects")
+        .executableTarget(
+            name: "FunEffects",
+            path: "Sources/FlipCardsNative",
+            resources: [
+                .process("Resources")
+            ]
+        )
     ]
 )
